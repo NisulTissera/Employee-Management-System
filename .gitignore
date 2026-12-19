@@ -1,0 +1,29 @@
+# Sensitive database exports
+Database/
+*.sql
+!sql/ems_clean.sql
+
+# Local configuration
+.env
+.env.*
+config/db.local.php
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Dependencies
+/vendor/
